@@ -9,19 +9,35 @@
     <title>HablaConmigo</title>
     <link rel="stylesheet" href="/style.css">
     <link rel="manifest" href="/manifest.json">
-    <meta name="mobile-web-app-capable" content="yes">
 </head>
 <body>
     <div class="container">
         <h1>HablaConmigo</h1>
-        <a href="/comida/index.html"><img src="/public/comida.png" class="pictograma" alt="Comida"></a>
-        <a href="/emociones/index.html"><img src="/public/emociones.png" class="pictograma" alt="Emociones"></a>
-        <a href="/viajes/index.html"><img src="/public/auto.png" class="pictograma" alt="Paseos"></a>
-        <a href="/ayuda/index.html"><img src="/public/ayuda.png" class="pictograma" alt="Ayuda"></a>
-        <footer>HablaConmigo es una aplicación 100% gratuita creada por Raúl Rodríguez Clavero, 2025, Chile.</footer>
+
+        <div class="menu-inicio">
+            <a href="/comida/index.html">
+                <img src="/public/comida.png" class="pictograma" alt="Comida">
+            </a>
+
+            <a href="/emociones/index.html">
+                <img src="/public/emociones.png" class="pictograma" alt="Emociones">
+            </a>
+
+            <a href="/viajes/index.html">
+                <img src="/public/auto.png" class="pictograma" alt="Paseos">
+            </a>
+
+            <a href="/ayuda/index.html">
+                <img src="/public/ayuda.png" class="pictograma" alt="Ayuda">
+            </a>
+        </div>
+
+        <footer>
+            HablaConmigo es una aplicación 100% gratuita creada por Raúl Rodríguez Clavero, 2025, Chile.
+        </footer>
     </div>
+
     <script>
-     
         // Registrar el Service Worker
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', () => {

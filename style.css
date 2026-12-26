@@ -1,9 +1,9 @@
 body {
-  font-family: Arial, sans-serif;
-  text-align: center;
-  min-height: 100vh;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    min-height: 100vh;
     margin: 0;
-    width: 100vw
+    width: 100%;
 }
 
 .container {
@@ -11,29 +11,65 @@ body {
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    max-width: 100vw;
+    max-width: 100%;
     height: auto;
 }
+
 .pictograma {
-  width: 300px;
-  height: 300px;
-  margin: 10px;
-  cursor: pointer;
-  border: 2px solid #007bff;
-  border-radius: 5px;
+    width: 300px;
+    height: 300px;
+    margin: 10px;
+    cursor: pointer;
+    border: 2px solid #007bff;
+    border-radius: 5px;
 }
+
 .pictograma:hover {
-  border-color: #0056b3;
+    border-color: #0056b3;
+}
+
+/* Menú principal */
+
+.menu-inicio {
+    display: grid;
+    grid-template-columns: minmax(0, 300px);
+    gap: 20px;
+    justify-content: center;
+    width: 100%;
+    padding: 10px 16px;
+    box-sizing: border-box;
+}
+
+.menu-inicio a {
+    display: block;
+}
+
+.menu-inicio .pictograma {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 1 / 1;
+    object-fit: contain;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Vista desktop */
+
+@media (min-width: 768px) {
+    .menu-inicio {
+        grid-template-columns: repeat(2, 300px);
+    }
 }
 
 footer {
-text-align: center;
-padding: 10px;
-border-top: solid 1px #ccc;
+    text-align: center;
+    padding: 10px;
+    border-top: solid 1px #ccc;
 }
 
-h1{
-  text-align: center;
-padding: 10px;
-border-bottom: solid 1px #ccc;
+h1 {
+    text-align: center;
+    padding: 10px;
+    border-bottom: solid 1px #ccc;
 }
