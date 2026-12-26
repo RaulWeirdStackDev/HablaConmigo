@@ -1,4 +1,4 @@
-const CACHE_NAME = 'hablaconmigo-v4';
+const CACHE_NAME = 'hablaconmigo-v5';
 const urlsToCache = [
   '/',
   '/index.html',
@@ -35,7 +35,7 @@ const urlsToCache = [
   '/viajes/index.html',
   '/viajes/assets/img/auto.jpeg',
   '/viajes/assets/img/caminar.png',
-  '/viajes/assets/img/parque.png',
+  '/viajes/assets/img/Parque.png',
   '/viajes/assets/img/perro.png',
   '/viajes/assets/img/escuela.png',
   '/viajes/assets/img/trabajar.png',
